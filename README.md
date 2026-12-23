@@ -1,5 +1,6 @@
 
-<img src="98_84c9ef400ab248a2e4a3b31139e21163.jpg
+<img src="98_84c9ef400ab248a2e4a3b31139e21163.jpg" width="300">
+
 
 <div align="center">
 
