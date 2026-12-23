@@ -1,5 +1,22 @@
-## Hi there 👋
+## 
+<div align="center">
 
+# ‧₊˚ ୨ৎ 𝐴𝐿𝐸𝑋𝐴𝑁𝐷𝐸𝑅 𝐼 ୨ৎ ˚₊‧
+
+![Tsar Alexander I](Untitled72_20261223185900.jpg)
+
+### ︶꒦꒷ 🇷🇺 ୨ৎ 🇷🇺 ꒷꒦︶
+
+*just a boy in a bicorne hat*  
+*writing treaties just like that*  
+*peace in Tilsit, war in the snow*  
+*history books never really know ୨ৎ*
+
+⋆｡°✩ ── ♡ ── ✩°｡⋆
+
+
+
+</div>
 <!--
 **Alexander-the1/Alexander-the1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
