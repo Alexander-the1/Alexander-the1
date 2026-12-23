@@ -1,16 +1,18 @@
 ## 
 <div align="center">
 
-# ‧₊˚ ୨ৎ 𝐴𝐿𝐸𝑋𝐴𝑁𝐷𝐸𝑅 𝐼 ୨ৎ ˚₊‧
+#  ୨ৎ ˚₊‧ 𝐴𝐿𝐸𝑋𝐴𝑁𝐷𝐸𝑅 𝐼 ୨ৎ ˚₊‧
 
-![Tsar Alexander I](Untitled72_20261223185900.jpg)
-
+   ᴊᴇᴀʟᴏᴜsʏ, ᴊᴇᴀʟᴏᴜsʏ, ᴊᴇᴀʟᴏᴜsʏ. 
+   
 ### ︶꒦꒷ 🇷🇺 ୨ৎ 🇷🇺 ꒷꒦︶
 
-*just a boy in a bicorne hat*  
-*writing treaties just like that*  
-*peace in Tilsit, war in the snow*  
-*history books never really know ୨ৎ*
+ ୨ৎ ────═༻ ✧
+ 
+𝑗𝑢𝑠𝑡 𝑎 𝑏𝑜𝑦 𝑖𝑛 𝑎 𝑏𝑖𝑐𝑜𝑟𝑛𝑒 ℎ𝑎𝑡  
+𝑤𝑟𝑖𝑡𝑖𝑛𝑔 𝑡𝑟𝑒𝑎𝑡𝑖𝑒𝑠 𝑗𝑢𝑠𝑡 𝑙𝑖𝑘𝑒 𝑡ℎ𝑎𝑡  
+𝑝𝑒𝑎𝑐𝑒 𝑖𝑛 𝑇𝑖𝑙𝑠𝑖𝑡, 𝑤𝑎𝑟 𝑖𝑛 𝑡ℎ𝑒 𝑠𝑛𝑜𝑤  
+ℎ𝑖𝑠𝑡𝑜𝑟𝑦 𝑏𝑜𝑜𝑘𝑠 𝑛𝑒𝑣𝑒𝑟 𝑟𝑒𝑎𝑙𝑙𝑦 𝑘𝑛𝑜𝑤 ୨ৎ  
 
 ⋆｡°✩ ── ♡ ── ✩°｡⋆
 
