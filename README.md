@@ -1,7 +1,8 @@
 
+<img src="your-divider-filename.png" width="300">
 
 <div align="center">
-<img src="your-divider-filename.png" width="300">
+
    
 #  ୨ৎ ˚₊‧ 𝐴𝐿𝐸𝑋𝐴𝑁𝐷𝐸𝑅 𝐼 ୨ৎ ˚₊‧
 
