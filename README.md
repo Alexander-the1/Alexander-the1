@@ -1,5 +1,5 @@
 
-<img src="your-divider-filename.png" width="300">
+<img src="98_84c9ef400ab248a2e4a3b31139e21163.jpg
 
 <div align="center">
 
