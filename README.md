@@ -21,6 +21,7 @@
 ⋆｡°✩ ── ♡ ── ✩°｡⋆
 
 <img src="Untitled72_20261223185900.jpg" width="350">
+<img src="IMG_20261224_021644.png" width="350">
 
 </div>
 <!--
